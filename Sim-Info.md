@@ -97,4 +97,3 @@ Improve the **QUBO objective function** by adding:
 - **QoS delay weighting**
 
 This ensures the quantum solver optimizes **real network priorities**, not just **raw CQI**.
-```
