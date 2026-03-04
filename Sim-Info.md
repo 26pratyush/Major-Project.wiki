@@ -27,7 +27,7 @@ Each slot the scheduler:
 
 ---
 
-## Relationship
+# 2. Relationship
 
 Each time slot:
 
@@ -48,7 +48,7 @@ KPIs logged → next slot
 
 ---
 
-# 3 & 4. Quantum Speed + Performance
+# 3. Quantum Speed + Performance
 
 The exponential slowdown is real — **Simulated Annealing (SA)** over a **QUBO** of size `U × R` binary variables is:
 
@@ -67,7 +67,7 @@ Result:
 
 ---
 
-## Two Fixes
+# 4. Two Fixes
 
 ### 1. Speed
 
